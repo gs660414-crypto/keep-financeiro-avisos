@@ -1,0 +1,10 @@
+{
+  "name": "robo-avisos-keep-financeiro",
+  "private": true,
+  "type": "module",
+  "description": "Confere se entrou nota nova no Keep financeiro e avisa a equipe (Web Push).",
+  "dependencies": {
+    "firebase-admin": "13.10.0",
+    "web-push": "3.6.7"
+  }
+}
